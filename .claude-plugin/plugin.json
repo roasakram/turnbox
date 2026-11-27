@@ -1,0 +1,9 @@
+{
+  "name": "turnbox",
+  "version": "0.1.0",
+  "author": { "name": "roasakram" },
+  "homepage": "https://github.com/roasakram/turnbox",
+  "repository": "https://github.com/roasakram/turnbox",
+  "license": "MIT",
+  "description": "A native macOS card in the screen corner when a session finishes: summary, suggested replies, and a reply box that answers the session"
+}

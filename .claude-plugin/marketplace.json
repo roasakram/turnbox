@@ -1,0 +1,8 @@
+{
+  "name": "turnbox",
+  "owner": { "name": "roasakram" },
+  "description": "Turnbox: a corner card when it's your turn in Claude Code",
+  "plugins": [
+    { "name": "turnbox", "source": "./", "description": "Corner card with summary, suggested replies and a reply box for each finished reply" }
+  ]
+}
